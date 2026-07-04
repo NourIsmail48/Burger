@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Barlow Condensed", sans-serif;
+}
+section{
+    padding: 40px 0px;
+}
+.container{
+    width: 85%;
+    margin: auto;
+    overflow: auto;
+}
+.float-left{
+    float: left;
+}
+.float-right{
+    float: right;
+}
+.title{
+    text-align: center;
+}
+.title h2{
+    font-size: 65px;
+    color: #fff;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
